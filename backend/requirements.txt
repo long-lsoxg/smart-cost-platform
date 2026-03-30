@@ -1,0 +1,31 @@
+# FastAPI 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Neo4j 图数据库
+neo4j==5.17.0
+
+# 文件处理
+python-docx==1.1.0
+PyMuPDF==1.23.8
+openpyxl==3.1.2
+pandas==2.2.0
+
+# 认证与安全
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# 工具
+pydantic==2.5.3
+pydantic-settings==2.1.0
+httpx==0.26.0
+aiofiles==23.2.1
+
+# 日志
+loguru==0.7.2
